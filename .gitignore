@@ -1,0 +1,4 @@
+
+shopwise/pgvector/
+shopwise/app/__pycache__/
+shopwise/.env
