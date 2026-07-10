@@ -320,4 +320,3 @@ MIT — Feel free to use in your project.
 ---
 
 > 💡 **Tip:** Production mein OpenAI API key ko environment variable ke through daalo, kabhi `.env` file mein hardcode mat karo!
->>>>>>> 499bcb4 (Production-ready Shopwise-RAG: hybrid search (BM25+Vector), Hinglish LLM, Prometheus metrics, rate limiting, Docker Compose, Railway deploy, CI/CD)
