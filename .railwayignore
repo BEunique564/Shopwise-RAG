@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+.git
+.gitignore
+pgvector/
+*.md
+.DS_Store
+.env
+init-db/
+seed/
+uploads/
