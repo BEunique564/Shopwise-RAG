@@ -1,1 +1,1 @@
-# Shopwise-RAG-
+# Shopwise-RAG
